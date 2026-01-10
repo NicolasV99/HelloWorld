@@ -9,7 +9,7 @@ As a web developer, my goal is to strengthen my programming and web development 
 This small project was created to practice basic web development skills, including DOM manipulation and event handling. This is a minimal, functional example of how JavaScript can make a static webpage interactive.
 
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/VdD11JK_bYI)
 
 # Development Environment
 
